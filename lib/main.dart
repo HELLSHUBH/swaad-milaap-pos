@@ -1,5 +1,8 @@
 import 'package:flutter/material.dart';
 
+import 'app/theme.dart';
+import 'app/router.dart';
+
 void main() {
   runApp(const SwaadMilaapPOS());
 }
@@ -9,20 +12,11 @@ class SwaadMilaapPOS extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    return MaterialApp(
+    return MaterialApp.router(
       title: 'Swaad Milaap POS',
       debugShowCheckedModeBanner: false,
-      home: Scaffold(
-        body: Center(
-          child: Text(
-            'Swaad Milaap POS',
-            style: TextStyle(
-              fontSize: 32,
-              fontWeight: FontWeight.bold,
-            ),
-          ),
-        ),
-      ),
+      theme: AppTheme.lightTheme,
+      routerConfig: appRouter,
     );
   }
 }
